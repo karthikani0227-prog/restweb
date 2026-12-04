@@ -52,23 +52,6 @@ Publish the website in the given URL.
 <div class="contact-note"><h2>Come hungry. Leave happy.</h2><p>Whether you are planning a family lunch, a casual dinner or a special celebration, our team is ready to welcome you.</p><div class="map-placeholder">ROYAL SPICE<br><small>Anna Nagar · Chennai</small></div></div></section></main><footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer></body></html>
 
 <!DOCTYPE html>
-<html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Home</title><link rel="stylesheet" href="style.css"></head>
-<body>
-<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
-<nav class="navbar"><a class="active" href="index.html">Home</a><a href="menu.html">Menu</a><a href="administration.html">Administration</a><a href="contact.html">Contact Us</a></nav>
-<main class="container">
-<section class="hero"><div class="hero-content"><p class="eyebrow">A TASTE OF TRADITION</p><h1>Celebrate Flavours.<br>Share Happiness.</h1><p>Discover authentic Indian recipes, freshly prepared with aromatic spices and the finest ingredients. Make every meal a royal experience.</p><a class="button" href="menu.html">EXPLORE OUR MENU</a></div></section>
-<section class="home-cards">
-<article class="feature-card"><h2>Our Special Menu</h2><img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=900&q=85" alt="Indian curry"><p>Traditional favourites and chef's specials, prepared fresh every day.</p><a href="menu.html" class="text-link">View all dishes →</a></article>
-<article class="feature-card"><h2>Gather Around</h2><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Restaurant dining area"><p>A warm, welcoming place for family dinners, celebrations and friends.</p><a href="contact.html" class="text-link">Plan your visit →</a></article>
-<article class="feature-card"><h2>Meet Our Team</h2><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85" alt="Chef preparing food"><p>Our passionate team brings care, creativity and hospitality to your table.</p><a href="administration.html" class="text-link">Meet the team →</a></article>
-</section>
-<section class="welcome"><h2>Welcome to Royal Spice</h2><p>From comforting classics to celebratory feasts, every plate is made to bring people together. We believe great food begins with quality ingredients, careful preparation and a generous serving of hospitality.</p></section>
-</main>
-<footer class="footer"><p>© 2026 Royal Spice Restaurant · Designed by <strong>Kisothkumar E</strong></p></footer>
-</body></html>
- <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Royal Spice | Menu</title><link rel="stylesheet" href="style.css"></head><body>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>ROYAL <b>SPICE</b><small>AUTHENTIC INDIAN CUISINE</small></span></a></header>
 <nav class="navbar"><a href="index.html">Home</a><a class="active" href="menu.html">Menu</a><a href="administration.html">Administration</a><a href="contact.html">Contact Us</a></nav>
@@ -79,7 +62,7 @@ Publish the website in the given URL.
 <article class="food-card"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=80" alt="Butter chicken"><div><h3>Butter Chicken</h3><p>Tender chicken in a rich buttery sauce.</p><b>₹290</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=700&q=80" alt="Masala dosa"><div><h3>Masala Dosa</h3><p>Crisp dosa served with potato masala.</p><b>₹110</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=700&q=80" alt="Chole bhature"><div><h3>Chole Bhature</h3><p>Spiced chickpeas with fluffy fried bread.</p><b>₹160</b></div></article>
-<article class="food-card"><img src="https://images.unsplash.com/photo-1574653853027-5d3ac2f7e9a3?auto=format&fit=crop&w=700&q=80" alt="Tandoori chicken"><div><h3>Tandoori Chicken</h3><p>Yoghurt-marinated chicken roasted in a tandoor.</p><b>₹320</b></div></article>
+<article class="food-card"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=600&q=80" alt="Tandoori Chicken"><div><h3>Tandoori Chicken</h3><p>Yoghurt-marinated chicken roasted in a tandoor.</p><b>₹320</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Vegetable pizza"><div><h3>Garden Veg Pizza</h3><p>Cheese, garden vegetables and herbs.</p><b>₹220</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=700&q=80" alt="Pasta"><div><h3>Masala Pasta</h3><p>Pasta tossed in a lightly spiced sauce.</p><b>₹190</b></div></article>
 <article class="food-card"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Burger"><div><h3>Classic Veg Burger</h3><p>Vegetable patty, lettuce and house sauce.</p><b>₹150</b></div></article>
@@ -543,14 +526,9 @@ body {
 }
 ```
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-03 205013.png>)
-![alt text](<Screenshot 2026-12-03 205030.png>)
-![alt text](<Screenshot 2026-12-03 205111-1.png>)
-![alt text](<Screenshot 2026-12-03 205124.png>)
-![alt text](<Screenshot 2026-12-03 205141.png>)
-![alt text](<Screenshot 2026-12-03 205152.png>)
-![alt text](<Screenshot 2026-12-03 205201.png>)
-![alt text](<Screenshot 2026-12-03 205222.png>)
-
+![alt text](<Screenshot 2026-12-04 154005.png>)
+![alt text](<Screenshot 2026-12-04 154023.png>)
+![alt text](<Screenshot 2026-12-04 154037.png>)
+![alt text](<Screenshot 2026-12-04 154050.png>)
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
